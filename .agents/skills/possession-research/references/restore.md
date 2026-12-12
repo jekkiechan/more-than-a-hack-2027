@@ -10,6 +10,8 @@
    `main` and a generic cache default may still select an older package. Use the
    exact versioned manifest from the documented delivery branch. Do not change
    unrelated working files or claim the delivery merged without checking.
+   Check the [private archive record](../../../../docs/research/PRIVATE_ARCHIVES.md):
+   a retired branch is unavailable, so report it as missing; do not retrain silently.
 3. For SoccerNet raw inputs, use the authorized
    [Hugging Face source](../../../../experiments/SOCCERNET_DATA_ACCESS.md):
    `OpenSportsLab/SoccerNet-GAR`, `tracking-full` branch, declaration-pinned

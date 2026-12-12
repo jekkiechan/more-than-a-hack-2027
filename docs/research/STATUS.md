@@ -321,6 +321,11 @@ historical diagnostics. Do not reopen closed public gates or use the reused
 
 ## Artifacts and delivery
 
+Private archive retirement (12 December 2026): the private cache is being slimmed
+from 14.7 GB to 2.92 GB of LFS to get under quota. Main keeps the active package;
+eleven large research-archive branches are retired, and their cited receipts stay frozen.
+See [private archives](PRIVATE_ARCHIVES.md) for what remains restorable.
+
 The [turnover archive](../../experiments/results/turnover_supervision_private_delivery.json)
 is uploaded to private `mtah-data:research/turnover-supervision-v1-parts`
 at `f1de198`. A fresh isolated LFS download verifies both byte-preserving
