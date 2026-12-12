@@ -7,6 +7,7 @@ there is no required tour of every document.
 | --- | --- |
 | What is adopted, next, blocked or awaiting delivery? | [STATUS](STATUS.md) |
 | How do I restore/run the package or find its evidence? | [BASELINE](../../experiments/BASELINE.md), active manifest and policy |
+| Which private `mtah-data` archives still exist? | [Private archives](PRIVATE_ARCHIVES.md) |
 | How do I perform this research task? | [One research skill](../../.agents/skills/possession-research/SKILL.md), then its applicable reference |
 | Where is the implementation / what do terms mean? | [Research code map and vocabulary](../../experiments/README.md) |
 | What was tried / what should not be repeated? | [Searchable experiment index](EXPERIMENTS.md#find-a-study), then a study report |
